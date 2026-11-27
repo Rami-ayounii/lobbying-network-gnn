@@ -1,0 +1,16 @@
+# Allow-list: only the two study folders and these top-level files are ever tracked.
+/*
+!/.gitignore
+!/README.md
+!/lack-gnn-project/
+!/littlesis-gnn-project/
+
+# Never track: caches, data, run outputs, logs, binaries
+__pycache__/
+*.pyc
+**/data/
+**/artifacts/
+**/results/
+/lack-gnn-project/logs/
+/lack-gnn-project/kaggle/
+/lack-gnn-project/presentation/

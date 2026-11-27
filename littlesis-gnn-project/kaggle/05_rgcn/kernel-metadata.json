@@ -1,0 +1,15 @@
+{
+  "id": "ramiayouni/littlesis-gnn-05-rgcn",
+  "title": "LittleSis GNN 05 RGCN",
+  "code_file": "05_rgcn.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["ramiayouni/littlesis-gnn-src"],
+  "competition_sources": [],
+  "kernel_sources": ["ramiayouni/littlesis-gnn-03-prepare", "ramiayouni/littlesis-gnn-04-baselines"]
+}

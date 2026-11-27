@@ -1,0 +1,14 @@
+{
+  "id": "ramiayouni/littlesis-gnn-06-model-comparison",
+  "title": "LittleSis GNN 06 Model Comparison",
+  "code_file": "06_model_comparison.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["ramiayouni/littlesis-gnn-src"],
+  "competition_sources": [],
+  "kernel_sources": ["ramiayouni/littlesis-gnn-03-prepare", "ramiayouni/littlesis-gnn-05-rgcn", "ramiayouni/littlesis-gnn-06a-core2-robustness"]
+}

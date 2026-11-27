@@ -1,0 +1,14 @@
+{
+  "id": "ramiayouni/littlesis-gnn-01-download-audit",
+  "title": "LittleSis GNN 01 Download Audit",
+  "code_file": "01_download_audit.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

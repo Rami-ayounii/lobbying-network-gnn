@@ -1,0 +1,14 @@
+{
+  "id": "ramiayouni/littlesis-gnn-07-results-analysis",
+  "title": "LittleSis GNN 07 Results Analysis",
+  "code_file": "07_results_analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["ramiayouni/littlesis-gnn-src"],
+  "competition_sources": [],
+  "kernel_sources": ["ramiayouni/littlesis-gnn-03-prepare", "ramiayouni/littlesis-gnn-05-rgcn"]
+}
